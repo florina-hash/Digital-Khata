@@ -1,2 +1,3 @@
 server/node_modules
 server_ex/node_modules
+server/.env
