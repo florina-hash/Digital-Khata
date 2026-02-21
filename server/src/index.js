@@ -7,7 +7,7 @@ const apple = express();
 apple.use("/", route);
 apple.use("/json",jsonRoute);
 apple.use("/Owner",(req,res) => {
-    res.json({name:"Ramesh Kaka"});
+    res.json({"owner":"Florina"});
 });
 apple.listen(5001,()=>{
     console.log("🚀Counter Running at port 5001");
